@@ -1,13 +1,13 @@
 import random
 
 #Give the random list
-shoot = {1: "Paper", 2: "Rock", 3: "Scissors"}
+shoot = [1, "Paper", 2, "Rock", 3, "Scissors"]
 #make choices for numerical input later
 choice_1 = "Paper"
 choice_2 = "Rock"
 choice_3 = "Scissors"
 #make random shot based on earlier list
-computer_shot = random.choice(shoot)
+computer_shoot = random.choice(list(shoot.keys()))
 
 #Welcome player to game
 print("Welcome to Paper, Rock, Scissors! ")
@@ -30,16 +30,16 @@ else:
 
 #Have players choice go against random shoot
 
-if choice == choice_1 and computer_shot == "Rock":
+if choice == choice_1 and computer_shoot == "Rock":
     print("Paper covers rock. YOU WIN!")
-elif choice == choice_2 and computer_shot == "Scissors":
+elif choice == choice_2 and computer_shoot == "Scissors":
     print("Rock crushes scissors. YOU WIN!")
-elif choice == choice_3 and computer_shot == "Paper":
+elif choice == choice_3 and computer_shoot == "Paper":
     print("Scissors cut paper. YOU WIN!")
-elif choice == computer_shot:
+elif choice == computer_shoot:
     print("Both selected ", choice,". TRY AGAIN")
 else:
-    print(choice, "loses to ", computer_shot)
+    print(choice, "loses to ", computer_shoot)
 
 
 
